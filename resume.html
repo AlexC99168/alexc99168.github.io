@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Chen — Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Crimson+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --bg-primary: #fafaf9;
+            --text-primary: #1c1917;
+            --text-secondary: #57534e;
+            --border: #e7e5e4;
+            --accent: #0f766e;
+        }
+        body{font-family:'Crimson Pro',serif;background:var(--bg-primary);color:var(--text-primary);margin:0}
+        .container{max-width:1000px;margin:0 auto;padding:2rem}
+        header{padding:2rem 0 1rem}
+        nav{display:flex;gap:1.25rem;margin-top:0.75rem}
+        nav a{font-family:'IBM Plex Mono',monospace;color:var(--text-secondary);text-decoration:none}
+        nav a:hover{color:var(--accent)}
+        h1{margin:0;font-weight:300}
+        .embed-wrap{border:1px solid var(--border);border-radius:4px;overflow:hidden;margin-top:2rem}
+        .embed-wrap iframe{width:100%;height:800px;border:0;display:block}
+        .controls{text-align:center;margin-top:1rem}
+        .controls a{font-family:'IBM Plex Mono',monospace;color:var(--accent);text-decoration:none}
+        @media(max-width:768px){.embed-wrap iframe{height:500px}}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Alex Chen</h1>
+            <p style="color:var(--text-secondary);margin:0.25rem 0 0">Computer Science Student</p>
+            <nav>
+                <a href="index.html#about">About</a>
+                <a href="index.html#projects">Projects</a>
+                <a href="resume.html">Resume</a>
+            </nav>
+        </header>
+
+        <main>
+            <h2 style="margin-top:1.5rem">Resume</h2>
+            <p style="color:var(--text-secondary);margin-top:0.5rem">View or download the PDF version of my resume below.</p>
+
+            <div class="embed-wrap">
+                <iframe src="resume.pdf" title="Alex Chen Resume" loading="lazy"></iframe>
+            </div>
+
+            <div class="controls">
+                <p style="margin:0.6rem 0"><a href="resume.pdf" download>Download Resume (PDF)</a></p>
+            </div>
+        </main>
+
+        <footer id="contact">
+            <nav class="footer-nav">
+                <a href="index.html#about">About</a>
+                <a href="index.html#projects">Projects</a>
+                <a href="resume.html">Resume</a>
+            </nav>
+        </footer>
+    </div>
+</body>
+</html>
